@@ -1571,5 +1571,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-01"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1999",
+    "titulo": "Lanzamiento de Napster 2.0",
+    "texto": "El 3 de diciembre de 1999, Napster lanzó su versión 2.0, consolidándose como el servicio de intercambio de archivos P2P más influyente de la época. Esta plataforma revolucionó la industria musical al permitir que millones de usuarios compartieran archivos MP3 directamente desde sus computadoras personales.",
+    "fuentes": [
+      {
+        "nombre": "Computer History Museum",
+        "url": "https://computerhistory.org/blog/napster-the-day-the-music-changed/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-03"
   }
 ]
