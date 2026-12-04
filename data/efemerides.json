@@ -1585,5 +1585,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-03"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1996",
+    "titulo": "Lanzamiento de la versión 3.0 de Internet Explorer",
+    "texto": "Microsoft lanzó Internet Explorer 3.0 el 4 de diciembre de 1996, marcando un punto de inflexión en la guerra de los navegadores. Esta versión fue la primera en incluir un soporte sólido para hojas de estilo CSS y controles ActiveX, desafiando seriamente el dominio de Netscape Navigator en aquella época.",
+    "fuentes": [
+      {
+        "nombre": "Microsoft PressPass",
+        "url": "https://news.microsoft.com/1996/12/04/microsoft-internet-explorer-3-0-for-windows-3-1-is-now-available/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-04"
   }
 ]
