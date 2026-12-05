@@ -1599,5 +1599,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-04"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1997",
+    "titulo": "Lanzamiento de la versión 4.0 de Netscape Communicator",
+    "texto": "El 5 de diciembre de 1997, Netscape lanzó la versión 4.04 de su suite de software Communicator. Esta actualización fue fundamental para mejorar la estabilidad y seguridad de uno de los navegadores más populares de la época, consolidando su presencia en la 'guerra de los navegadores' de finales de los años 90.",
+    "fuentes": [
+      {
+        "nombre": "Netscape Archive",
+        "url": "https://www.jwz.org/doc/mail-news.html"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-05"
   }
 ]
