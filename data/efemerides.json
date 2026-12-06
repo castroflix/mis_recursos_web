@@ -1613,5 +1613,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-05"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1994",
+    "titulo": "Lanzamiento de Netscape Navigator 1.0",
+    "texto": "El 6 de diciembre de 1994, Netscape Communications lanzó la versión 1.0 de su navegador web, Netscape Navigator. Este software revolucionó la navegación en Internet al introducir características innovadoras como la carga progresiva de imágenes y la capacidad de visualizar páginas mientras se descargaban, convirtiéndose rápidamente en el estándar de la industria durante los años 90.",
+    "fuentes": [
+      {
+        "nombre": "Netscape Navigator 1.0 Release History",
+        "url": "https://www.jwz.org/doc/mail-news.html"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-06"
   }
 ]
