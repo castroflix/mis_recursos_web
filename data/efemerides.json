@@ -1627,5 +1627,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-06"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1995",
+    "titulo": "Microsoft anuncia su giro estratégico hacia Internet",
+    "texto": "El 7 de diciembre de 1995, Microsoft celebró el histórico 'Internet Strategy Day', donde redefinió el rumbo de la compañía para volcarse por completo en la World Wide Web. Durante este evento, Bill Gates anunció el compromiso de integrar tecnologías web en el ecosistema Windows, licenciar Java y desarrollar activamente su propio navegador para competir en la red.",
+    "fuentes": [
+      {
+        "nombre": "Wired - History of Microsoft Internet Strategy",
+        "url": "https://www.wired.com"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-07"
   }
 ]
