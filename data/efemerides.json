@@ -1641,5 +1641,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-07"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "2004",
+    "titulo": "IBM vende su división de ordenadores personales a Lenovo",
+    "texto": "El 8 de diciembre de 2004, IBM anunció la venta de su división de computadoras personales a la firma china Lenovo por 1.250 millones de dólares. Este acuerdo marcó el fin de una era para la icónica compañía estadounidense que había popularizado el concepto de PC en la década de 1980. La transacción catapultó a Lenovo al mercado global de la tecnología, permitiéndole adquirir marcas legendarias como la línea de portátiles ThinkPad.",
+    "fuentes": [
+      {
+        "nombre": "IBM Newsroom",
+        "url": "https://www.ibm.com/news/ca/en/2004/12/08/c6395.html"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-08"
   }
 ]
