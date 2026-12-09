@@ -1655,5 +1655,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-08"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1968",
+    "titulo": "Douglas Engelbart presenta La Madre de Todas las Demos",
+    "texto": "En esta fecha histórica, Douglas Engelbart revolucionó la informática al presentar por primera vez el ratón, la interfaz gráfica de usuario, el hipertexto y la videoconferencia en tiempo real. Esta demostración en San Francisco sentó las bases de la computación personal tal como la conocemos hoy en día.",
+    "fuentes": [
+      {
+        "nombre": "Computer History Museum",
+        "url": "https://computerhistory.org/blog/the-mother-of-all-demos-presented-by-douglas-engelbart/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-09"
   }
 ]
