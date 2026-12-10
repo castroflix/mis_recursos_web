@@ -1669,5 +1669,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-09"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1996",
+    "titulo": "Lanzamiento de la versión 3.0 de Netscape Navigator",
+    "texto": "El 10 de diciembre de 1996, Netscape Communications lanzó la versión 3.0 de su icónico navegador web. Esta actualización fue fundamental en la época, introduciendo mejoras significativas en el soporte multimedia, plugins y la integración de JavaScript, consolidándose como el principal competidor frente a Internet Explorer durante la famosa guerra de los navegadores.",
+    "fuentes": [
+      {
+        "nombre": "Netscape Navigator History",
+        "url": "https://www.netscape.com"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-10"
   }
 ]
