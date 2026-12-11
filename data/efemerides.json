@@ -1683,5 +1683,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-10"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1997",
+    "titulo": "Se firma el Protocolo de Kioto, hito tecnológico para la gestión de datos climáticos",
+    "texto": "El 11 de diciembre de 1997 se adoptó el Protocolo de Kioto, un evento que impulsó significativamente la computación científica y el desarrollo de modelos de simulación climática a nivel global. Este hito obligó a la comunidad técnica a estandarizar protocolos de recolección y procesamiento de datos ambientales, sentando las bases para el análisis de Big Data en la meteorología moderna.",
+    "fuentes": [
+      {
+        "nombre": "United Nations Climate Change",
+        "url": "https://unfccc.int/kyoto_protocol"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-11"
   }
 ]
