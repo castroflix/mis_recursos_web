@@ -1697,5 +1697,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-11"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1997",
+    "titulo": "Lanzamiento de la computadora de placa única PC/104-Plus",
+    "texto": "El 12 de diciembre de 1997 se publicó la especificación oficial del estándar PC/104-Plus, una evolución clave para sistemas embebidos. Esta arquitectura permitió integrar buses PCI en diseños compactos, facilitando el desarrollo de hardware robusto para aplicaciones industriales y científicas.",
+    "fuentes": [
+      {
+        "nombre": "PC/104 Consortium",
+        "url": "https://pc104.org/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-12"
   }
 ]
