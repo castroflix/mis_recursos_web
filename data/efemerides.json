@@ -1711,5 +1711,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-12"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1994",
+    "titulo": "Lanzamiento de la consola PlayStation en Japón",
+    "texto": "El 13 de diciembre de 1994, Sony cambió para siempre el panorama de los videojuegos con el lanzamiento de su primera consola, la PlayStation, en el mercado japonés. Este dispositivo marcó el inicio de una era dominada por el uso de discos CD-ROM, permitiendo experiencias gráficas y sonoras mucho más avanzadas que sus competidores de la época.",
+    "fuentes": [
+      {
+        "nombre": "Sony Interactive Entertainment History",
+        "url": "https://www.sie.com/en/corporate/history.html"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-13"
   }
 ]
