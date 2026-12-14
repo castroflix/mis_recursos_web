@@ -1725,5 +1725,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-13"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1994",
+    "titulo": "Lanzamiento oficial del navegador Netscape Navigator 1.0",
+    "texto": "El 14 de diciembre de 1994, la compañía Netscape Communications lanzó la versión 1.0 de su navegador web, Netscape Navigator. Este software fue fundamental para la popularización de la World Wide Web durante la década de los 90, introduciendo innovaciones clave como las cookies y el soporte para tablas en el diseño de páginas web.",
+    "fuentes": [
+      {
+        "nombre": "Computer History Museum",
+        "url": "https://computerhistory.org/blog/netscape-navigator-1-0-released/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-14"
   }
 ]
