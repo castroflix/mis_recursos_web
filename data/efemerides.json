@@ -1753,5 +1753,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-16"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1903",
+    "titulo": "Nacimiento de George Dantzig, pionero de la optimización lineal",
+    "texto": "El 17 de diciembre de 1903 nació George Dantzig, un matemático estadounidense fundamental para la informática moderna. Es mundialmente reconocido por desarrollar el algoritmo simplex, una herramienta esencial para resolver problemas de programación lineal que se utiliza hasta hoy en la optimización de recursos y sistemas complejos.",
+    "fuentes": [
+      {
+        "nombre": "Britannica",
+        "url": "https://www.britannica.com/biography/George-Dantzig"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-17"
   }
 ]
