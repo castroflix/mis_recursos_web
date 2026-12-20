@@ -1795,5 +1795,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-19"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1990",
+    "titulo": "Tim Berners-Lee publica la primera página web de la historia",
+    "texto": "El 20 de diciembre de 1990, Tim Berners-Lee puso en funcionamiento el primer servidor web y la primera página web en el CERN. Este hito marcó el nacimiento de la World Wide Web, permitiendo que la información pudiera ser compartida y enlazada de forma global a través de Internet.",
+    "fuentes": [
+      {
+        "nombre": "CERN",
+        "url": "https://home.cern/science/computing/birth-web"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-20"
   }
 ]
