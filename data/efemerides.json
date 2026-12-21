@@ -1809,5 +1809,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-20"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1968",
+    "titulo": "Douglas Engelbart presenta La Madre de Todas las Demos",
+    "texto": "El 9 de diciembre de 1968, Douglas Engelbart realizó una histórica demostración pública en San Francisco que cambió el rumbo de la informática. Durante este evento, se presentaron por primera vez conceptos revolucionarios como el ratón de computadora, las ventanas, el hipertexto y la videoconferencia, sentando las bases de la computación personal moderna.",
+    "fuentes": [
+      {
+        "nombre": "SRI International",
+        "url": "https://www.sri.com/about/history/the-mother-of-all-demos/"
+      }
+    ],
+    "aproximado": true,
+    "fecha": "2026-12-21"
   }
 ]
