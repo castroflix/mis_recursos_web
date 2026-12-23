@@ -1837,5 +1837,19 @@
     ],
     "aproximado": true,
     "fecha": "2026-12-22"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1947",
+    "titulo": "John Bardeen, Walter Brattain y William Shockley demuestran el primer transistor",
+    "texto": "En los Laboratorios Bell, estos tres científicos lograron el funcionamiento del primer transistor de contacto puntual, un hito que cambiaría la historia de la electrónica para siempre. Este dispositivo semiconductor permitió sustituir las voluminosas y frágiles válvulas de vacío, sentando las bases para la miniaturización de los ordenadores modernos.",
+    "fuentes": [
+      {
+        "nombre": "Computer History Museum",
+        "url": "https://computerhistory.org/profile/transistor/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-23"
   }
 ]
