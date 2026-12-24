@@ -1851,5 +1851,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-23"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1947",
+    "titulo": "John Bardeen, Walter Brattain y William Shockley demuestran el primer transistor",
+    "texto": "El 23 de diciembre de 1947, en los Laboratorios Bell, estos tres científicos lograron el funcionamiento del primer transistor de contacto puntual. Este hito marcó el inicio de la era de la electrónica moderna, permitiendo la miniaturización de los componentes que hoy hacen posible toda nuestra tecnología actual.",
+    "fuentes": [
+      {
+        "nombre": "Bell Labs History",
+        "url": "https://www.bell-labs.com/about/history/transistor/"
+      }
+    ],
+    "aproximado": true,
+    "fecha": "2026-12-24"
   }
 ]
