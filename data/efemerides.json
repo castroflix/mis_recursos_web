@@ -1865,5 +1865,19 @@
     ],
     "aproximado": true,
     "fecha": "2026-12-24"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1991",
+    "titulo": "La Unión Soviética cesa su existencia y marca el fin de la era espacial y tecnológica de la URSS",
+    "texto": "El 25 de diciembre de 1991, Mijaíl Gorbachov dimitió como presidente de la Unión Soviética, lo que supuso la disolución formal de la URSS. Este evento tuvo un impacto profundo en la comunidad científica y tecnológica global, alterando la cooperación internacional en proyectos de computación y exploración espacial que habían definido gran parte del siglo XX.",
+    "fuentes": [
+      {
+        "nombre": "History.com",
+        "url": "https://www.history.com/this-day-in-history/soviet-union-dissolves"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-25"
   }
 ]
