@@ -1879,5 +1879,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-25"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1995",
+    "titulo": "Lanzamiento de la versión 2.0 de Internet Explorer",
+    "texto": "El 26 de diciembre de 1995, Microsoft lanzó Internet Explorer 2.0 para Windows 95 y Windows NT. Esta versión marcó un hito importante al introducir soporte para JavaScript, tablas HTML y marcos, permitiendo a Microsoft competir más directamente con Netscape Navigator en la creciente guerra de los navegadores.",
+    "fuentes": [
+      {
+        "nombre": "Microsoft News Center",
+        "url": "https://news.microsoft.com/1995/12/26/microsoft-releases-internet-explorer-2-0/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-26"
   }
 ]
