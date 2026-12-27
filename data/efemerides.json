@@ -1893,5 +1893,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-26"
+  },
+  {
+    "categoria": "Lenguajes de programación",
+    "anio": "1996",
+    "titulo": "Lanzamiento de la versión 1.0 de Ruby",
+    "texto": "El informático japonés Yukihiro Matsumoto lanzó oficialmente la versión 1.0 de Ruby, un lenguaje de programación orientado a objetos diseñado para optimizar la productividad y el disfrute del desarrollador. Con su sintaxis clara y elegante, Ruby influyó enormemente en la programación moderna y sentó las bases para el popular framework web Ruby on Rails.",
+    "fuentes": [
+      {
+        "nombre": "Sitio oficial de Ruby",
+        "url": "https://www.ruby-lang.org/es/about/"
+      }
+    ],
+    "aproximado": true,
+    "fecha": "2026-12-27"
   }
 ]
