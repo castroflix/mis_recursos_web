@@ -1907,5 +1907,19 @@
     ],
     "aproximado": true,
     "fecha": "2026-12-27"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1978",
+    "titulo": "Nace Nicholas Negroponte, fundador del MIT Media Lab",
+    "texto": "El 28 de diciembre de 1978 nació Nicholas Negroponte, una figura fundamental en la historia de la computación y el diseño tecnológico. Es mundialmente reconocido por fundar el MIT Media Lab y por su visión pionera sobre el futuro de la interacción humano-computadora en su influyente obra 'Ser Digital'.",
+    "fuentes": [
+      {
+        "nombre": "MIT Media Lab",
+        "url": "https://www.media.mit.edu/people/nicholas/overview/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-28"
   }
 ]
