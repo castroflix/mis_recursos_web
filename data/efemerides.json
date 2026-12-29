@@ -1921,5 +1921,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-28"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1994",
+    "titulo": "Lanzamiento de la consola Sega Saturn en Japón",
+    "texto": "El 29 de diciembre de 1994, Sega lanzó oficialmente su consola de 32 bits, la Sega Saturn, en el mercado japonés. Este sistema marcó un hito en la era de los videojuegos al apostar por una arquitectura compleja basada en múltiples procesadores, compitiendo directamente en la quinta generación de consolas.",
+    "fuentes": [
+      {
+        "nombre": "Sega Retro",
+        "url": "https://segaretro.org/Sega_Saturn"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-29"
   }
 ]
