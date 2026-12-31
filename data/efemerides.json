@@ -1949,5 +1949,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-30"
+  },
+  {
+    "categoria": "Sistemas operativos",
+    "anio": "1994",
+    "titulo": "Lanzamiento de la versión 1.0 de FreeBSD",
+    "texto": "El 31 de diciembre de 1994, el proyecto FreeBSD lanzó oficialmente su versión 1.0. Este sistema operativo de tipo Unix, derivado de BSD, se convirtió en una pieza fundamental para la infraestructura de internet gracias a su estabilidad y su licencia permisiva.",
+    "fuentes": [
+      {
+        "nombre": "FreeBSD Foundation",
+        "url": "https://www.freebsd.org/doc/en/articles/history/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2026-12-31"
   }
 ]
