@@ -1963,5 +1963,19 @@
     ],
     "aproximado": false,
     "fecha": "2026-12-31"
+  },
+  {
+    "categoria": "Hardware e historia de la computación",
+    "anio": "1983",
+    "titulo": "ARPANET adopta oficialmente el protocolo TCP/IP",
+    "texto": "El 1 de enero de 1983, ARPANET completó su transición obligatoria al conjunto de protocolos TCP/IP. Este cambio histórico permitió que diferentes redes se comunicaran entre sí, sentando las bases técnicas fundamentales para el nacimiento de la Internet moderna tal como la conocemos hoy.",
+    "fuentes": [
+      {
+        "nombre": "Internet Society",
+        "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet/"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2027-01-01"
   }
 ]
