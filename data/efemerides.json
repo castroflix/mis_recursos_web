@@ -1977,5 +1977,19 @@
     ],
     "aproximado": false,
     "fecha": "2027-01-01"
+  },
+  {
+    "categoria": "Software y aplicaciones",
+    "anio": "1997",
+    "titulo": "Lanzamiento de la versión 1.0 de Netscape Communicator",
+    "texto": "El 2 de enero de 1997, Netscape Communications lanzó oficialmente la versión 1.0 de su suite de software Netscape Communicator. Este conjunto de herramientas integraba el navegador web con funciones de correo electrónico, grupos de noticias y edición de páginas web, marcando un paso clave en la evolución de las suites de aplicaciones de internet durante la década de los 90.",
+    "fuentes": [
+      {
+        "nombre": "Netscape Archive",
+        "url": "https://www.jwz.org/doc/mail-history.html"
+      }
+    ],
+    "aproximado": false,
+    "fecha": "2027-01-02"
   }
 ]
